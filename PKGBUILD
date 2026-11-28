@@ -11,7 +11,7 @@
 
 pkgname=darktable-r6m3
 pkgver=5.6.2
-pkgrel=2
+pkgrel=3
 pkgdesc='darktable with experimental Canon EOS R6 Mark III support (patched LibRaw)'
 arch=(x86_64)
 url='https://darktable.org'
